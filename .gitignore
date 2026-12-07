@@ -1,0 +1,9 @@
+# never commit: signing keystore, firebase client config, build output
+keys/
+app/google-services.json
+build/
+app/build/
+.gradle/
+local.properties
+*.iml
+.idea/
